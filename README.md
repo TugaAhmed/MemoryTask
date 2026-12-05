@@ -2,7 +2,7 @@
 **Open-Source Reconstruction of a Cognitive Memory Task for Eye-Tracking–Based Cognitive Load Assessment**
 
 <p align="center">
-  <img src="images/gameplay.gif" width="700" height="700">
+  <img src="images/gameplay.gif" width="1000" height="1000">
 </p>
 
 ## Short Description
