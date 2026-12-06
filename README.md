@@ -172,14 +172,8 @@ is available at:
 *(Add dataset link)*
 
 ### Citation (BibTeX)
-```bibtex
-@software{yousif_restorer_vr,
-  author = {Yousif, Tuga},
-  title = {Restorer VR: A Memory-Based Cognitive Load Assessment Game},
-  year = {2025},
-  url = {https://github.com/your-repo},
-}
-```
+The code is currently associated with a manuscript in preparation. The full citation and publication details will be provided once the manuscript is published.
+For questions about the code or requests to use it, please contact the author at tugakariem@gmail.com.
 
 ## License
 
