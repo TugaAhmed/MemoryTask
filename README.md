@@ -170,8 +170,16 @@ A dataset containing eye-tracking and task performance data collected using this
 is available in [HuggingFace](https://huggingface.co/datasets/TugaYousif/VR_Cognitive_Load_EyeTracking_Dataset/tree/main) : 
 
 ### Citation (BibTeX)
-The code and dataset are currently associated with a manuscript in preparation. The full citation and publication details will be provided once the manuscript is published.
-For questions about the code or requests to use it, please contact the author at tugakariem@gmail.com.
+If you use this code in your research, please cite the following paper:
+```bash
+@article{yousif2026assessing,
+  title={Assessing Intrinsic Cognitive Load in Immersive Environments using Eye Movement Dynamics: A Data-Driven Approach with a Novel Dataset},
+  author={Yousif, Tuga and Bulbul, Abdullah},
+  journal={arXiv preprint arXiv:2612.32665},
+  year={2026}
+}
+```
+For questions about the code, please contact the author at tugakariem@gmail.com.
 
 ## License
 
