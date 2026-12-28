@@ -6,11 +6,11 @@
 </p>
 
 ## Short Description
-**Memory VR Game (Restorer)** is an open-source Unity3D reconstruction of the *Restorer* memory task from the [Neuronation](https://www.neuronation.com/) cognitive training app, adapted for immersive virtual reality.    
+**VR Memory Task** is an open-source Unity3D reconstruction of the *Restorer* memory task from the [Neuronation](https://www.neuronation.com/) cognitive training app, adapted for immersive virtual reality.    
 
 The goal of this reconstruction is to provide a controlled, open-source, research-grade memory task suitable for cognitive science, HCI, and VR experimentation. This VR version was developed as part of a research study examining **intrinsic cognitive load** using **non-intrusive eye-tracking indicators**.   
 
-The game presents participants with a grid of objects during a 8-second memorization phase. After this phase, some or all objects disappear, and the participant must recall and fill the empty positions by selecting the correct objects from a set of visual options. Across 26 levels of increasing complexity, the game induces varying degrees of intrinsic cognitive load by increasing memory and spatial recall demands.   
+The task presents participants with a grid of objects during a 8-second memorization phase. After this phase, some or all objects disappear, and the participant must recall and fill the empty positions by selecting the correct objects from a set of visual options. Across 26 levels of increasing complexity, the game induces varying degrees of intrinsic cognitive load by increasing memory and spatial recall demands.   
 
  To isolate intrinsic load and minimize extraneous cognitive effort, the VR environment was intentionally designed to be minimalistic and distraction-free: a plain room, neutral lighting, and a virtual screen directly in front of the participant. Participants interacted using VR controllers, and all gameplay was preceded by gaze calibration and task familiarization.
 
@@ -18,6 +18,18 @@ The game presents participants with a grid of objects during a 8-second memoriza
   <img src="images/env.png" width="500" height="500">
 </p>
 
+
+## Related Resources
+
+| Resource | Link |
+| :--- | :--- |
+| **Paper** – *Assessing Intrinsic Cognitive Load in Immersive Environments using Eye Movement Dynamics: A Data-Driven Approach with a Novel Dataset* | [arXiv:2612.32665](https://arxiv.org/abs/2612.32665) |
+| **Dataset** – VR Cognitive Load Eye-Tracking Dataset | [Hugging Face](https://huggingface.co/datasets/TugaYousif/VR_Cognitive_Load_EyeTracking_Dataset) |
+| **Reasoning Task VR Implementation** | [GitHub](https://github.com/TugaAhmed/ReasoningTask) |
+| **Attention Task VR Implementation**  | [GitHub](https://github.com/TugaAhmed/AttentionTask) |
+| **Analysis Pipeline** – Processing, Feature Extraction , Machine Learning & Deep Learning Models | [GitHub](https://github.com/TugaAhmed/vr-cognitive-load-eye-tracking) |
+
+## Dataset
 During gameplay, two main data streams were recorded in real time:
 
 - **Eye-tracking metrics**:  
@@ -25,6 +37,9 @@ During gameplay, two main data streams were recorded in real time:
 
 - **Task performance metrics**:  
   Level number, task start and end time, duration, selected objects, and correctness.
+
+The dataset is publicly available on Hugging Face:  
+**[VR Cognitive Load Eye-Tracking Dataset](https://huggingface.co/datasets/TugaYousif/VR_Cognitive_Load_EyeTracking_Dataset/tree/main)**
 
 
 ## Tools & Technologies Used
@@ -152,25 +167,13 @@ The task performance dataset includes:
 
 ## Research Use & Citation
 
-This project is an open-source VR reconstruction of a structured memory task, developed
-and used for research on **intrinsic cognitive load assessment in immersive VR environments**
-using eye-tracking data.
-
-The game was used to collect synchronized eye-tracking and task performance data
+This app was used to collect synchronized eye-tracking and task performance data
 for modeling cognitive load during memory-intensive VR tasks.
 
-If you use this software, dataset, or any derived material in academic work,
-**please cite both the repository and the associated publication**.
+If you use this software, dataset, or any derived material in an academic work,
+**please cite associated publication**.
 
 ### Associated Paper
-*(To be added when published)*  
-
-### Dataset
-A dataset containing eye-tracking and task performance data collected using this game
-is available in [HuggingFace](https://huggingface.co/datasets/TugaYousif/VR_Cognitive_Load_EyeTracking_Dataset/tree/main) : 
-
-### Citation (BibTeX)
-If you use this code in your research, please cite the following paper:
 ```bash
 @article{yousif2026assessing,
   title={Assessing Intrinsic Cognitive Load in Immersive Environments using Eye Movement Dynamics: A Data-Driven Approach with a Novel Dataset},
@@ -185,17 +188,14 @@ For questions about the code, please contact the author at tugakariem@gmail.com.
 
 This project is released under the **MIT License**.
 
-You are free to use, modify, and distribute this software for research and educational
-purposes, provided that proper attribution is given.
-
 > **Note:** This repository does not redistribute proprietary Unity Asset Store content.
 Third-party assets (e.g., Brick Project Studio) are subject to their own licenses and must
 be obtained separately by the user.
 
 ## Acknowledgements
 
-This project was inspired by memory-based cognitive tasks commonly used in
-digital cognitive training platforms, including the *Restorer* task from **Neuronation**.
+This project was inspired by reasoning-based cognitive tasks commonly used in
+digital cognitive training platforms, including the *FormFusion* task from **Neuronation**.
 This implementation is an independent, open-source reconstruction designed
 exclusively for research purposes.
 
