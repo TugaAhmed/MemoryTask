@@ -1,6 +1,4 @@
-# Memory VR Game (Restorer)
-**Open-Source Reconstruction of a Cognitive Memory Task for Eye-Tracking–Based Cognitive Load Assessment**
-
+# VR-Based Memory Task for Cognitive Load Assessment Using Eye Tracking
 <p align="center">
   <img src="images/gameplay.gif" width="1000" height="1000">
 </p>
